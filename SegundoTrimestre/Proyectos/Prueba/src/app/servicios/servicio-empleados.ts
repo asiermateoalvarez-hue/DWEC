@@ -4,7 +4,7 @@ import { ModeloEmpleado } from '../modelos/modelo-empleado';
 @Injectable({
   providedIn: 'root'
 })
-export class ServicioEmpleadosService {
+export class ServicioEmpleados {
     empleados = signal<ModeloEmpleado[]>([
         { identificador: 1, nombre: 'Juan', apellidos: 'García López', becario: false },
         { identificador: 2, nombre: 'Ana', apellidos: 'Murillo López', becario: true },
