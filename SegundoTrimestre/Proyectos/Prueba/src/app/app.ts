@@ -13,5 +13,5 @@ import { ServicioEmpleados } from './servicios/servicio-empleados';
 export class App {
   protected readonly title = signal('Prueba');
 
-  empleados = inject(ServicioEmpleados).empleados;
+  empleados = inject(ServicioEmpleados);
 }
