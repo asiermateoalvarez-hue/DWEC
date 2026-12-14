@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { ModeloEmpleado } from '../../modelos/modelo-empleado';
 
 @Component({
@@ -8,15 +8,19 @@ import { ModeloEmpleado } from '../../modelos/modelo-empleado';
   templateUrl: './empleado.html',
 })
 export class Empleado {
+  @Input() info!: ModeloEmpleado;
 
-info: ModeloEmpleado;
+  ocultar() : void {
+    this.info.visible = false;
+  }
 
-constructor() {
-  this.info = {
-    identificador: 1,
-    nombre: 'Juan',
-    apellidos: 'García López',
-    becario: false
-    }
+  mostrarInfoAlert(): void {
+  const mensaje = `Información del Empleado:\n\n` +
+  `Identificador: ${this.info.identificador}\n` +
+  `Nombre: ${this.info.nombre}\n` +
+  `Apellidos: ${this.info.apellidos}\n` +
+  `Becario: ${this.info.becario ? 'Sí' : 'No'}`;
+  
+    alert(mensaje);
   }
 }
