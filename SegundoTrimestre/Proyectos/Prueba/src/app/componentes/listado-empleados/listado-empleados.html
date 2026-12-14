@@ -1,0 +1,5 @@
+<ng-container *ngFor="let emp of empleadosService.empleados()">
+    <app-empleado *ngIf="emp.visible" [empleado]="emp">
+
+    </app-empleado>
+</ng-container>
