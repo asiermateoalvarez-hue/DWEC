@@ -6,9 +6,9 @@ import { ModeloEmpleado } from '../modelos/modelo-empleado';
 })
 export class ServicioEmpleados {
     empleados = signal<ModeloEmpleado[]>([
-        { identificador: 1, nombre: 'Juan', apellidos: 'García López', becario: false },
-        { identificador: 2, nombre: 'Ana', apellidos: 'Murillo López', becario: true },
-        { identificador: 3, nombre: 'Diego', apellidos: 'Martín García', becario: true },
-        { identificador: 4, nombre: 'Antonio', apellidos: 'Martín López', becario: false }
+        { identificador: 1, nombre: 'Juan', apellidos: 'García López', becario: false, visible: true },
+        { identificador: 2, nombre: 'Ana', apellidos: 'Murillo López', becario: true, visible: true },
+        { identificador: 3, nombre: 'Diego', apellidos: 'Martín García', becario: true, visible: true },
+        { identificador: 4, nombre: 'Antonio', apellidos: 'Martín López', becario: false, visible: true }
     ]);
 }
