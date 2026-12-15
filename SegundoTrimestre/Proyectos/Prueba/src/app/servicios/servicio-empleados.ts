@@ -11,4 +11,9 @@ export class ServicioEmpleados {
         { identificador: 3, nombre: 'Diego', apellidos: 'Martín García', becario: true, visible: true },
         { identificador: 4, nombre: 'Antonio', apellidos: 'Martín López', becario: false, visible: true }
     ]);
+
+    getEmpleadoById(id: number): ModeloEmpleado | undefined {
+        const empleadosActuales =  this.empleados();
+        return empleadosActuales.find(empleado => empleado.identificador === id);
+    }
 }
