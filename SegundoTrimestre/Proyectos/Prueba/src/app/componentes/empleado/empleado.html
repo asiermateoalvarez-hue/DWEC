@@ -1,5 +1,5 @@
 <div class="card" style="width: 18rem;">
-    <div class="card-header">
+    <div class="card-header" style="display: flex; justify-content: space-between; align-items: center;">
         <span>{{ info.nombre }} - {{ info.apellidos }}</span>
         <button class="btn btn-sm btn-secondary" (click)="ocultar()">
             Ocultar
@@ -16,5 +16,7 @@
         </p>
 
         <button class="btn btn-primary" (click)="mostrarInfoAlert()">mostrarInfoAlert</button>
+
+        <a class="btn btn-outline-primary" [routerLink]="['/detalle-empleado, info.identificador']" style="margin-left: 8px;">Ver detalle</a>
     </div>
 </div>
