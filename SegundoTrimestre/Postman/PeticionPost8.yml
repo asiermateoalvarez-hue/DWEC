@@ -1,0 +1,25 @@
+info:
+  name: PeticionPost8
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: https://jsonplaceholder.typicode.com/posts/
+  body:
+    type: json
+    data: |-
+      {
+        "id": 101,
+        "title": "Post de prueba",
+        "body": "Contenido del post",
+        "userId": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
